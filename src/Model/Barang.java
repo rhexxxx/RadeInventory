@@ -1,4 +1,4 @@
-package Database;
+package Model;
 
 public class Barang {
     private String kode;
@@ -43,5 +43,10 @@ public class Barang {
 
     public void setStok(int stok) {
         this.stok = stok;
+    }
+
+    @Override
+    public String toString() {
+        return kode + " - " + nama + " (Stok: " + stok + ")";
     }
 }
